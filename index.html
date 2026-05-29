@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- SEO Meta Tags -->
+  <title>InspectPro | Jasa Inspeksi Mobil Bekas Bandung Raya Terpercaya & Netral</title>
+  <meta name="description"
+    content="Jasa inspeksi mobil bekas profesional & 100% independen di Bandung Raya. Cek 150+ titik (mesin, sasis, bekas tabrak/banjir) mulai Rp 350rb. Laporan PDF & Foto HD instan dalam 2 jam. Hindari beli mobil bodong!">
+  <meta name="keywords"
+    content="inspeksi mobil bekas bandung, jasa cek mobil bandung, inspektor mobil bandung, inspectpro, cek mobil bekas bekas banjir sasis tabrakan">
+  <meta name="author" content="InspectPro Indonesia">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inspectpro.id/">
+  <meta property="og:title" content="InspectPro | Jasa Inspeksi Mobil Bekas Bandung Raya Terpercaya">
+  <meta property="og:description"
+    content="Cek 150+ titik mobil bekas impian Anda sebelum membeli. 100% Netral, laporan PDF cepat dalam 2 jam, garansi bebas banjir & bekas tabrakan fatal.">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=1200&auto=format&fit=crop">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="InspectPro | Jasa Inspeksi Mobil Bekas Bandung Raya Terpercaya">
+  <meta property="twitter:description"
+    content="Hindari rugi puluhan juta rupiah karena membeli mobil bekas bermasalah. Hubungi InspectPro sekarang!">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#080A0F', // Obsidian Dark Gray
+              card: '#12141C', // Deep Slate Card Background
+              red: '#ED0000',  // Logo Red
+              redLight: '#FF3B30', // Glowing Red
+              orange: '#FF5A1F', // Orange CTA
+              orangeHover: '#E04A15',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Premium CSS Styles -->
+  <style>
+    /* Prevent horizontal overflow on mobile */
+    html,
+    body {
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: #05060A;
+      font-family: 'Inter', sans-serif;
+      /* Safe area insets for notched phones (iPhone X+) */
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    /* Better touch scrolling on iOS */
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Smooth Scrollbar Customization (desktop only) */
+    @media (min-width: 768px) {
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #05060A;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #11131e;
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ed0000;
+      }
+    }
+
+    /* Glassmorphism Card Style */
+    .glass-card {
+      background: rgba(18, 20, 28, 0.5);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(237, 0, 0, 0.25);
+      box-shadow: 0 10px 30px -10px rgba(237, 0, 0, 0.12);
+    }
+
+    /* Glowing Effects */
+    .glow-orange {
+      box-shadow: 0 0 25px rgba(255, 90, 31, 0.45);
+    }
+
+    .glow-red {
+      box-shadow: 0 0 25px rgba(237, 0, 0, 0.35);
+    }
+
+    /* Reduce glow intensity on mobile for performance */
+    @media (max-width: 640px) {
+      .glow-orange {
+        box-shadow: 0 0 15px rgba(255, 90, 31, 0.35);
+      }
+
+      .glow-red {
+        box-shadow: 0 0 15px rgba(237, 0, 0, 0.25);
+      }
+    }
+
+    /* Pulse Anim keyframes */
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.8;
+      }
+
+      50% {
+        transform: scale(1.05);
+        opacity: 0.4;
+      }
+
+      100% {
+        transform: scale(0.95);
+        opacity: 0.8;
+      }
+    }
+
+    .pulse-effect {
+      animation: pulse-ring 2.5s infinite ease-in-out;
+    }
+
+    /* Custom Floating animations */
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .floating-anim {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Respect user's reduced motion preference */
+    @media (prefers-reduced-motion: reduce) {
+
+      .pulse-effect,
+      .floating-anim,
+      .animate-pulse,
+      .animate-ping {
+        animation: none !important;
+      }
+    }
+
+    /* Accordion transitions */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, opacity 0.2s ease-out;
+      opacity: 0;
+    }
+
+    .faq-answer.open {
+      max-height: 500px;
+      opacity: 1;
+      transition: max-height 0.4s ease-in, opacity 0.3s ease-in;
+    }
+
+    /* Background grid pattern */
+    .grid-bg {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Ensure minimum touch targets for accessibility (44x44px) */
+    button,
+    a {
+      min-height: 44px;
+    }
+
+    nav a,
+    .mobile-nav-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Mobile-specific: prevent long words from causing overflow */
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    li,
+    span {
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+  </style>
+
+  <!-- JSON-LD LocalBusiness & Service Schema for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://inspectpro.id/#business",
+        "name": "InspectPro Indonesia",
+        "image": "https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=600&auto=format&fit=crop",
+        "telephone": "+6281234567890",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Asia Afrika No. 123",
+          "addressLocality": "Bandung",
+          "addressRegion": "Jawa Barat",
+          "postalCode": "40111",
+          "addressCountry": "ID"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -6.917464,
+          "longitude": 107.619122
+        },
+        "url": "https://inspectpro.id",
+        "areaServed": [
+          "Bandung Kota",
+          "Kabupaten Bandung",
+          "Bandung Barat",
+          "Cimahi"
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://inspectpro.id/#service",
+        "serviceType": "Used Car Inspection Service",
+        "provider": {
+          "@id": "https://inspectpro.id/#business"
+        },
+        "name": "Jasa Inspeksi Mobil Bekas Profesional Independen",
+        "description": "Layanan pemeriksaan mobil bekas menyeluruh meliputi 150+ komponen sasis, mesin, transmisi, kelistrikan, bebas banjir, bebas tabrakan, kelengkapan surat-surat, dan test drive.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "IDR",
+          "lowPrice": "350000",
+          "highPrice": "750000",
+          "offerCount": "3"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="text-slate-100 grid-bg min-h-screen flex flex-col selection:bg-brand-red selection:text-white">
+
+  <!-- TOP PROMO BANNER (Urgensi) -->
+  <div
+    class="w-full bg-gradient-to-r from-red-950/70 via-brand-navy to-brand-navy py-2 px-4 text-center text-xs md:text-sm font-medium tracking-wide text-red-100 flex items-center justify-center gap-2 border-b border-red-900/30">
+    <span
+      class="inline-flex items-center px-1.5 py-0.5 rounded bg-brand-orange text-white text-[10px] font-extrabold uppercase animate-pulse">PROMO</span>
+    <span>Diskon Rp 50.000 untuk Booking Hari Ini! Sisa slot inspektor hari ini: <strong>2 Slot</strong></span>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-brand-navy/85 border-b border-slate-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Logo Inline SVG (Matches Client Logo) -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="h-10 w-auto flex items-center shrink-0 group-hover:scale-105 transition-all duration-300">
+          <!-- Embed Logogram SVG from Client Files -->
+          <svg class="h-8 w-auto" viewBox="0 0 824.46 392.59" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Part 1: Car shape / Speed lines (White) -->
+            <path fill="#FFFFFF"
+              d="M281.12,231.72c1.99-2.68,4.59-5.23,7.37-7.69l86.66-13.07c9.15-1.38,15.38-6.24,21.23-12.91l18.98-21.62c-29.69,4.65-57.91,9.57-86.61,15.86l-35,9.14c-8.71,2.28-16.28,7.01-21.96,13.94l-22.94,27.98,93.16-3.69,46.09-2.29c4.1-.2,7.81-1.11,12.14.01-57.98,9.5-115.91,16.86-174.65,23.47l-13.05,6.61c14.06-22.77,28.8-44.08,45.56-64.78-58.89-3.95-117-5.44-175.77-3.32l-43.99,2.45,12.42,62.04c-4.93-4.96-9.15-7.73-15.25-9.47-10.74-3.06-20.46-6.79-30.13-12.41l-1.36,70.78c-3.75-25.09-4.1-50.34-3.29-76.17l9.91-13.88c3.9,8.41,14.62,13.42,23.58,16.47l-9.79-39.49c-1.9-7.67.41-14.55,5.95-20.03,11.69-11.55,25.79-19.52,41.28-25.56,45.02-17.57,95.51-25.67,143.35-33.28l6.41-5.71c-4.98-1.15-9.41-2.16-13.39-4.46-.11-16.5,17.83-21.05,34.11-22.13l1.97,3.45c21.96-20.44,44.54-38.57,69.58-54.46,20.02-12.7,41.01-20.65,64.36-24.74,23.85-4.18,46.68-6.75,70.99-8.91,39.96-3.56,78.76-4.78,118.8-3.12,21.01.87,40.64,1.85,61.31,4.8,37.75,5.39,72.29,19.5,103.08,41.82,16.15,11.71,30.19,24.59,44.34,38.72,4.48,4.48,10.95,5.22,16.3,8.92l-21.66-4.58c-3.35-.71-6.38-2.77-8.89-5.21-20.68-20.13-43.52-36.9-69.83-48.95-22.82-10.46-46.49-17.28-71.47-18-35.46-1.03-46.09,26.36-61.62,53.94-10.58,3.88-19.98,8.42-29.61,14.51l9.52-17.54c7.58-13.98,15.22-27.43,24.4-40.43l10.88-12.57c-54.05-2.81-107.38-1.61-161.04,4.14-19.53,2.09-37.78,4.75-56.71,9.17-9.07,2.12-17.33,5.09-25.56,9.62-23.68,13.02-44.86,28.79-65.11,46.73l-33.49,32.13c56.33-4.66,110.56-8.16,166.31-8.2l105.4-.08-4.88,6.06-123.16,9.38-70.26,5.9c-35.68,2.99-70.12,7.72-105.26,14.41-40.58,7.72-88.41,22.05-120.07,49.3l79.88.66,81.52,3.52,19.95.78c35.99-12.46,71.8-22.05,109.15-29.75,31.62-6.52,62.31-11.91,95.21-13.89-10.77,6.87-20.71,13.74-28.25,23.93l-20.79,28.09c-6.68,9.02-14.88,14.85-26.45,15.91l-109.82,7.76Z" />
+            <!-- Part 2: Outer shield border (White) -->
+            <path fill="#FFFFFF"
+              d="M713.31,138.49c24.53,41.19,23.9,94.93-.02,137.58l15.02,13.23-15.63,18.92-13.58-12.15c-15.91,16.96-34.13,29.05-55.65,36.05-58.27,18.95-121.97-7.79-149.44-62.64-18.69-37.32-18.83-81.41-1.76-119.04,16.08-35.45,47.55-60.7,82.41-69.41,41.72-10.43,82.9.05,114.03,27.4l-14.22,14.93c-38.59-33.58-94.9-34.94-134.59-2.35-32.38,26.59-46.89,69.62-38.05,110.68,8.36,38.84,35.78,70.44,74.13,81.89,43.74,13.06,92.16-4.14,117.19-42.55,22.26-34.16,24.36-78.11,8.02-114.52l12.14-18.01Z" />
+            <!-- Part 3: Inspection Checkmark Inside Shield (Logo Red #ED0000) -->
+            <path fill="#ED0000"
+              d="M525.97,203.02c-.79-.86-2.43-3.09-1.68-3.58l3.41-2.2,25.67-.06,41.4,29.14,117.1-125.18c7.76-7.38,13.65-14.68,22.9-21.73-13.91,24.39-27.97,47.97-44.16,71.26l-87.2,125.39c-3.95,5.68-11.43,1.26-14.58-2.3l-51.08-57.81-11.79-12.92Z" />
+            <!-- Part 4: Speed line at the bottom (White) -->
+            <path fill="#FFFFFF"
+              d="M59.88,308.87c-8.26-.33-14.8,1.98-19.86,7.52l-18.51,20.3,108.78,8.87,125.72,8.04,10.23.72c6.14.43,12.38-.06,17.91,1.22-72.8.12-144.37-1.99-216.72-6.91l-55.7-5.27c-4.57-.43-8.78-3.22-11.73-6.66,2.87-3.93,7-6.36,9.3-9.96l16.44-25.81c2.35-3.7,8.85-5.74,13.7-5.54l183.45,7.59c11.9.49,21.67,3.2,31.27,9.68l29.25,19.73c5.5,3.71,11.85,6.09,18.73,6.47l73.87,4.16,8.11,1.26c-34.83,2.31-69.51,4.47-104.89,5-13.22.2-24.85-3.02-35.41-10.31l-19.49-13.46c-9.91-6.84-19.62-10.89-32.05-11.38l-132.4-5.23Z" />
+            <!-- Part 5: Speed line bottom right dot (Logo Red #ED0000) -->
+            <path fill="#ED0000"
+              d="M811.63,388.28c-5.57,6.84-14.23,4.69-20.22-.51l-78.99-68.7c-2.78-2.41.58-6.87,2.01-8.62l17.11-20.91c2.95-3.6,7.93-.26,10.48,1.92l78.09,66.69c5.45,4.66,5.66,12.76,1.27,18.15l-9.76,11.98Z" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span
+            class="font-heading font-extrabold text-xl tracking-tight text-white group-hover:text-brand-red transition-colors duration-300">Inspect<span
+              class="text-brand-red">Pro</span></span>
+          <span class="text-[9px] uppercase tracking-widest text-slate-400 font-semibold">Auto Inspector</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#layanan" class="hover:text-brand-red transition-colors duration-200">Cara Kerja</a>
+        <a href="#poincek" class="hover:text-brand-red transition-colors duration-200">Poin Cek</a>
+        <a href="#keunggulan" class="hover:text-brand-red transition-colors duration-200">Keunggulan</a>
+        <a href="#harga" class="hover:text-brand-red transition-colors duration-200">Harga Paket</a>
+        <a href="#faq" class="hover:text-brand-red transition-colors duration-200">FAQ</a>
+      </nav>
+
+      <!-- Live Status Indicator & Secondary CTA -->
+      <div class="hidden lg:flex items-center gap-6">
+        <div
+          class="flex items-center gap-2 bg-slate-900/80 px-3 py-1.5 rounded-full border border-slate-800 text-xs text-slate-300">
+          <span class="h-2 w-2 rounded-full bg-emerald-500 animate-ping"></span>
+          <span class="h-2 w-2 rounded-full bg-emerald-500 absolute"></span>
+          <span>4 Inspektor Aktif hari ini (Bandung Raya)</span>
+        </div>
+        <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20tertarik%20untuk%20pesan%20jasa%20inspeksi%20mobil%20bekas.%20Bagaimana%20prosedur%20booking%20jadwalnya%20ya%3F"
+          target="_blank"
+          class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm font-semibold hover:bg-slate-800 hover:border-brand-red/50 transition-all duration-300">
+          Hubungi WA
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button id="mobile-menu-btn"
+        class="md:hidden flex items-center justify-center p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 transition-colors duration-200">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Menu -->
+    <div id="mobile-menu"
+      class="hidden md:hidden w-full bg-brand-navy border-b border-slate-900/80 px-6 py-6 transition-all duration-300 flex flex-col gap-4">
+      <a href="#layanan"
+        class="mobile-nav-link text-lg font-medium text-slate-200 hover:text-brand-red py-1 transition-colors">Cara
+        Kerja</a>
+      <a href="#poincek"
+        class="mobile-nav-link text-lg font-medium text-slate-200 hover:text-brand-red py-1 transition-colors">Poin
+        Cek</a>
+      <a href="#keunggulan"
+        class="mobile-nav-link text-lg font-medium text-slate-200 hover:text-brand-red py-1 transition-colors">Keunggulan</a>
+      <a href="#harga"
+        class="mobile-nav-link text-lg font-medium text-slate-200 hover:text-brand-red py-1 transition-colors">Harga
+        Paket</a>
+      <a href="#faq"
+        class="mobile-nav-link text-lg font-medium text-slate-200 hover:text-brand-red py-1 transition-colors">FAQ</a>
+      <hr class="border-slate-900 my-2">
+      <div
+        class="flex items-center gap-2.5 text-xs text-slate-400 bg-slate-900/50 p-3 rounded-lg border border-slate-900">
+        <span class="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>4 Inspektor Siaga di Bandung Raya</span>
+      </div>
+      <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20tertarik%20untuk%20pesan%20jasa%20inspeksi%20mobil%20bekas.%20Bagaimana%20prosedur%20booking%20jadwalnya%20ya%3F"
+        target="_blank"
+        class="w-full text-center py-3 bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-red hover:to-brand-orange text-white font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-2 glow-orange">
+        <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+          <path
+            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.485.002 9.948-4.463 9.95-9.953.002-2.659-1.03-5.16-2.906-7.038A9.85 9.85 0 0 0 12.008 1.54c-5.485 0-9.95 4.464-9.952 9.955-.001 1.632.493 3.224 1.429 4.78l-.986 3.6 3.692-.969zm10.748-6.196c-.276-.139-1.637-.808-1.89-.9-.253-.093-.437-.139-.621.139-.184.277-.713.9-.874 1.085-.16.186-.322.208-.598.069-.276-.139-1.168-.431-2.225-1.374-.822-.733-1.377-1.639-1.538-1.916-.16-.277-.018-.427.12-.564.124-.123.276-.323.414-.485.137-.162.184-.277.276-.462.092-.185.046-.347-.023-.486-.069-.139-.621-1.498-.85-2.051-.223-.538-.448-.465-.621-.474-.16-.008-.344-.01-.529-.01-.184 0-.483.069-.736.347-.253.277-.966.944-.966 2.3 0 1.357.989 2.668 1.127 2.853.138.185 1.947 2.973 4.717 4.168.659.284 1.173.454 1.573.581.662.21 1.265.18 1.742.109.531-.079 1.637-.67 1.867-1.319.23-.648.23-1.204.161-1.319-.069-.115-.253-.185-.529-.324z" />
+        </svg>
+        Pesan Inspeksi via WA
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero"
+    class="relative pt-8 pb-16 sm:pt-12 sm:pb-24 md:pt-20 md:pb-36 flex items-center justify-center overflow-hidden">
+    <!-- Visual background glow elements (Red-focused aura) -->
+    <div
+      class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] md:w-[650px] h-[350px] md:h-[600px] rounded-full bg-brand-red/10 blur-[100px] pointer-events-none">
+    </div>
+    <div
+      class="absolute top-1/3 left-1/4 -translate-y-1/2 w-[250px] md:w-[450px] h-[250px] md:h-[450px] rounded-full bg-brand-orange/5 blur-[120px] pointer-events-none">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+        <!-- Hero Text & Copywriting -->
+        <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
+          <!-- Urgent Badge -->
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-950/40 border border-brand-red/30 text-brand-redLight text-xs font-semibold mb-6 animate-fade-in">
+            <span class="flex h-2 w-2 rounded-full bg-brand-red animate-pulse"></span>
+            <span>Jasa Inspeksi Independen Terlaris di Bandung Raya</span>
+          </div>
+
+          <!-- Headline Benefit (No jargon, strong trigger) -->
+          <h1
+            class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight text-white leading-[1.15] mb-5 sm:mb-6">
+            Beli Mobil Bekas Tanpa Was-was. <br class="hidden sm:inline">
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-redLight via-red-500 to-brand-orange">Cek
+              Dulu Sama Ahlinya.</span>
+          </h1>
+
+          <!-- Sub-headline Benefit -->
+          <p class="text-sm sm:text-base md:text-lg lg:text-xl text-slate-300 leading-relaxed max-w-2xl mb-6 sm:mb-8">
+            Hindari kerugian fatal puluhan juta akibat beli "mobil bodong" atau bekas kecelakaan besar. Tim inspektor
+            independen <strong class="text-white font-semibold">InspectPro</strong> memeriksa 150+ titik secara detail
+            di lokasi. Laporan PDF instan bergaransi dalam 2 jam!
+          </p>
+
+          <!-- Interactive Active Stat for Urgency -->
+          <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-8">
+            <!-- CTA Button WhatsApp (Red/Orange Premium Gradient) -->
+            <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20tertarik%20untuk%20pesan%20jasa%20inspeksi%20mobil%20bekas.%20Bagaimana%20prosedur%20booking%20jadwalnya%20ya%3F"
+              target="_blank"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-red hover:to-brand-orange text-white text-sm sm:text-base md:text-lg font-extrabold transition-all duration-300 gap-2.5 sm:gap-3 glow-orange transform hover:scale-[1.03] active:scale-[0.98]">
+              <!-- WhatsApp SVG -->
+              <svg class="h-6 w-6 fill-current text-white" viewBox="0 0 24 24">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.485.002 9.948-4.463 9.95-9.953.002-2.659-1.03-5.16-2.906-7.038A9.85 9.85 0 0 0 12.008 1.54c-5.485 0-9.95 4.464-9.952 9.955-.001 1.632.493 3.224 1.429 4.78l-.986 3.6 3.692-.969zm10.748-6.196c-.276-.139-1.637-.808-1.89-.9-.253-.093-.437-.139-.621.139-.184.277-.713.9-.874 1.085-.16.186-.322.208-.598.069-.276-.139-1.168-.431-2.225-1.374-.822-.733-1.377-1.639-1.538-1.916-.16-.277-.018-.427.12-.564.124-.123.276-.323.414-.485.137-.162.184-.277.276-.462.092-.185.046-.347-.023-.486-.069-.139-.621-1.498-.85-2.051-.223-.538-.448-.465-.621-.474-.16-.008-.344-.01-.529-.01-.184 0-.483.069-.736.347-.253.277-.966.944-.966 2.3 0 1.357.989 2.668 1.127 2.853.138.185 1.947 2.973 4.717 4.168.659.284 1.173.454 1.573.581.662.21 1.265.18 1.742.109.531-.079 1.637-.67 1.867-1.319.23-.648.23-1.204.161-1.319-.069-.115-.253-.185-.529-.324z" />
+              </svg>
+              <span>Booking Inspeksi Sekarang</span>
+            </a>
+
+            <a href="#harga"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl bg-slate-900/60 border border-slate-800/60 hover:border-brand-red/40 text-slate-300 hover:text-white font-semibold text-sm sm:text-base transition-all duration-300">
+              Lihat Harga & Paket
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div
+            class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-3 text-sm text-slate-400 border-t border-slate-900 pt-6 w-full max-w-md">
+            <div class="flex items-center gap-1.5">
+              <svg class="h-4.5 w-4.5 text-brand-redLight" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <span><strong>100%</strong> Netral & Objektif</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <svg class="h-4.5 w-4.5 text-brand-redLight" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M6.267 3.455a.75.75 0 00-.708-.523H4.562c-.888 0-1.61.722-1.61 1.61v1.62c0 .324.195.614.493.737l3.81 1.58a.75.75 0 00.708-.523l.63-2.128a.75.75 0 00-.518-.94L6.267 3.455zM12.982 7.012a.75.75 0 00.518.94l2.128.63a.75.75 0 00.708-.523h1.002c.888 0 1.61-.722 1.61-1.61V4.833c0-.324-.195-.614-.493-.737l-3.81-1.58a.75.75 0 00-.708.523l-.63 2.128a.75.75 0 00.518.941l1.196.354zM7.227 12.982a.75.75 0 00-.94-.518l-2.128-.63a.75.75 0 00-.708.523H2.45c-.888 0-1.61.722-1.61 1.61v1.62c0 .324.195.614.493.737l3.81 1.58a.75.75 0 00.708-.523l.63-2.128a.75.75 0 00-.518-.94l-1.196-.354zM13.482 17.267a.75.75 0 00.708.523h1.002c.888 0 1.61-.722 1.61-1.61v-1.62c0-.324-.195-.614-.493-.737l-3.81-1.58a.75.75 0 00-.708.523l-.63 2.128a.75.75 0 00.518.94l2.128.63z" />
+              </svg>
+              <span><strong>1,250+</strong> Mobil Terinspeksi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Premium Glass Hero Visual Banner (Car photo overlay + Stat bubble) -->
+        <div class="lg:col-span-5 relative w-full flex items-center justify-center">
+          <div class="relative w-full max-w-md lg:max-w-none">
+            <!-- Glowing aura back background (Red glow) -->
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-brand-red to-brand-orange rounded-2xl opacity-10 blur-xl pointer-events-none">
+            </div>
+
+            <!-- Main visual card container -->
+            <div
+              class="relative border border-slate-800 rounded-2xl overflow-hidden shadow-2xl bg-slate-900/40 backdrop-blur-sm">
+              <img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?q=80&w=600&auto=format&fit=crop"
+                alt="InspectPro Used Car Inspection"
+                class="w-full h-[200px] sm:h-[280px] md:h-[350px] object-cover brightness-90 contrast-105" />
+
+              <!-- Bottom overlay check point grid details -->
+              <div
+                class="p-4 sm:p-6 bg-gradient-to-t from-brand-navy via-slate-900/90 to-slate-900/70 border-t border-slate-800/80">
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex flex-col">
+                    <span class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Tipe Mobil Cek</span>
+                    <span class="text-sm sm:text-base font-bold text-white">Segala Jenis Sedan, SUV, MPV & LCGC</span>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 text-xs font-bold bg-red-950/40 border border-brand-red/30 text-brand-redLight rounded">150+
+                    Titik</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 text-xs text-slate-300">
+                  <div class="flex items-center gap-2">
+                    <svg class="h-4 w-4 text-brand-redLight" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>Sasis & Pilar Utama</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="h-4 w-4 text-brand-redLight" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>Kesehatan Mesin</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="h-4 w-4 text-brand-redLight" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>Bebas Banjir</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <svg class="h-4 w-4 text-brand-redLight" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>OBD Diagnostic Scanner</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating floating glass stats card -->
+            <div
+              class="absolute -top-6 -left-6 bg-slate-900/85 backdrop-blur-md border border-slate-800/80 px-4 py-3 rounded-xl shadow-xl flex items-center gap-3 hidden sm:flex floating-anim">
+              <div
+                class="h-10 w-10 rounded-full bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-[10px] text-slate-400 font-medium uppercase">Rating Kepuasan</span>
+                <span class="text-sm font-extrabold text-white">4.9 / 5.0 (Google Review)</span>
+              </div>
+            </div>
+
+            <!-- Floating live status overlay card -->
+            <div
+              class="absolute -bottom-6 -right-6 bg-slate-900/85 backdrop-blur-md border border-slate-800/80 px-5 py-3.5 rounded-xl shadow-xl flex items-center gap-3 hidden sm:flex">
+              <div class="relative flex h-3 w-3">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-redLight opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-brand-red"></span>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-[10px] text-slate-400 font-medium uppercase">Kecepatan Pengerjaan</span>
+                <span class="text-sm font-extrabold text-white">Laporan PDF Dalam 2 Jam</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS SECTION (Psikologis: Framing Kerugian) -->
+  <section class="py-14 sm:py-20 bg-slate-950 border-y border-slate-900/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Headline & Sub -->
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mb-4">
+          Beli Mobil Bekas Itu Menakutkan Jika Tanpa Ahli. <br class="hidden sm:inline">
+          <span class="text-brand-redLight">Jangan Sampai Mengalami Nasib Sial Ini!</span>
+        </h2>
+        <p class="text-slate-400">
+          Penjual nakal sering memoles bodi agar terlihat mulus sempurna, padahal menyembunyikan kerusakan fatal yang
+          memakan biaya puluhan juta untuk diperbaiki.
+        </p>
+      </div>
+
+      <!-- Pain Points Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8 mb-10 sm:mb-12">
+
+        <!-- Pain 1 -->
+        <div
+          class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-4 sm:gap-5 hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+            <!-- Engine broken SVG -->
+            <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Mimpi Buruk Turun Mesin</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Mesin dipoles mengkilap & diberi aditif pengental oli agar suara halus sesaat. Sebulan pakai, oli bocor
+              deras, mesin pincang, dan Anda harus **turun mesin (resiko Rp 15 - 30 Juta)**.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pain 2 -->
+        <div
+          class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-4 sm:gap-5 hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+            <!-- Crash / Chassis SVG -->
+            <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Sasis Utama Bekas Tabrak</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Bumper dan fender luar baru diganti & dicat ulang sangat mulus. Padahal, **sasis struktur utama
+              (apron/pilar) sudah bengkok** bekas tabrakan fatal yang membahayakan nyawa saat melaju kencang.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pain 3 -->
+        <div
+          class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-4 sm:gap-5 hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+            <!-- Flood SVG -->
+            <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Terjebak Mobil Bekas Banjir</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Karpet diganti baru, wewangian disemprot tebal. Namun kabel kelistrikan di kolong dasbor sudah mulai
+              berkarat. Siap-siap **konsleting sistem kelistrikan, ECU mati, & AC berbau apek permanen**.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- INTERACTIVE COMPARISON (Skenario Kalkulator Risiko) -->
+      <div
+        class="mt-10 sm:mt-16 w-full max-w-4xl mx-auto border border-slate-800 rounded-2xl overflow-hidden shadow-2xl bg-slate-900/30">
+        <div
+          class="p-6 md:p-8 bg-slate-900/60 border-b border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex flex-col text-center sm:text-left">
+            <span class="text-xs text-brand-redLight uppercase tracking-wider font-extrabold">Alat Ukur Keputusan</span>
+            <h4 class="text-xl font-heading font-bold text-white">Pilih Skenario Beli Mobil Bekas Anda</h4>
+          </div>
+          <!-- Interactive Toggler buttons -->
+          <div
+            class="flex flex-col sm:flex-row w-full sm:w-auto rounded-lg bg-slate-950 p-1 border border-slate-800 gap-1 sm:gap-0">
+            <button id="scenario-a-btn" onclick="toggleScenario('A')"
+              class="px-3 sm:px-4 py-2.5 sm:py-2 rounded-md text-xs sm:text-sm font-semibold transition-all duration-300 bg-red-700 text-white glow-red">Skenario
+              A: Tanpa Inspeksi</button>
+            <button id="scenario-b-btn" onclick="toggleScenario('B')"
+              class="px-3 sm:px-4 py-2.5 sm:py-2 rounded-md text-xs sm:text-sm font-semibold transition-all duration-300 text-slate-400 hover:text-white">Skenario
+              B: Dengan InspectPro</button>
+          </div>
+        </div>
+
+        <!-- Scenario content boxes -->
+        <div class="p-6 md:p-8">
+
+          <!-- Content Skenario A (Visible by default) -->
+          <div id="content-scenario-a" class="block animate-fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+              <div class="md:col-span-7">
+                <span
+                  class="inline-flex px-2 py-1 rounded bg-red-950/60 text-brand-redLight text-xs font-bold uppercase mb-3 border border-brand-red/30">Beli
+                  Kucing Dalam Karung</span>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed mb-4">
+                  Anda percaya ucapan manis penjual / calo tanpa memeriksa detail mekanis. Risiko kerugian di bawah ini
+                  siap mengintai tabungan keluarga Anda:
+                </p>
+                <ul class="space-y-3.5 text-xs md:text-sm text-slate-400">
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-brand-redLight font-extrabold text-base leading-none">✕</span>
+                    <span>Biaya perbaikan transmisi matic jebol: <strong>Rp 12.000.000 - Rp 20.000.000</strong></span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-brand-redLight font-extrabold text-base leading-none">✕</span>
+                    <span>Biaya sasis pilar apron bengkok (mobil tidak stabil): <strong>Rp 8.000.000 - Rp
+                        15.000.000</strong></span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-brand-redLight font-extrabold text-base leading-none">✕</span>
+                    <span>Ganti kompresor & evaporator AC bau apek bekas banjir: <strong>Rp 4.000.000 - Rp
+                        7.000.000</strong></span>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="md:col-span-5 bg-red-950/20 border border-brand-red/30 p-6 rounded-xl flex flex-col text-center">
+                <span class="text-xs text-brand-redLight uppercase font-semibold">Total Potensi Resiko</span>
+                <span class="text-2xl sm:text-3xl font-heading font-black text-brand-redLight my-2">Rp
+                  24.000.000+</span>
+                <span class="text-xs text-slate-500">ditambah rasa cemas permanen saat berkendara.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content Skenario B (Hidden by default) -->
+          <div id="content-scenario-b" class="hidden animate-fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+              <div class="md:col-span-7">
+                <span
+                  class="inline-flex px-2 py-1 rounded bg-red-950/40 text-brand-redLight text-xs font-bold uppercase mb-3 border border-brand-red/30">Langkah
+                  Cerdas & Aman</span>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed mb-4">
+                  Anda menyisihkan sedikit biaya inspeksi untuk mendapatkan kepastian mutlak dari tim ahli independen
+                  kami:
+                </p>
+                <ul class="space-y-3.5 text-xs md:text-sm text-slate-300">
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-emerald-400 font-extrabold text-base leading-none">✓</span>
+                    <span>Mengetahui persis kondisi 150+ titik mobil bekas sebelum transaksi.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-emerald-400 font-extrabold text-base leading-none">✓</span>
+                    <span>Bahan negosiasi harga ke penjual jika ada kerusakan kecil yang ditemukan.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-emerald-400 font-extrabold text-base leading-none">✓</span>
+                    <span>Tidur nyenyak & berkendara aman bersama seluruh anggota keluarga.</span>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="md:col-span-5 bg-red-950/30 border border-brand-red/30 p-6 rounded-xl flex flex-col text-center">
+                <span class="text-xs text-brand-redLight uppercase font-semibold">Biaya Inspeksi Cuma</span>
+                <span class="text-3xl font-heading font-black text-white my-2">Mulai Rp 350.000</span>
+                <span class="text-xs text-slate-400 font-semibold">Hemat puluhan juta & 100% Bebas Cemas!</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CARA KERJA SECTION (3 Langkah Sederhana) -->
+  <section id="layanan" class="py-14 sm:py-20 relative bg-brand-navy/35">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+        <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">Sangat Mudah & Praktis</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          3 Langkah Cepat Mengamankan Mobil Impian
+        </h2>
+        <p class="text-slate-400">
+          Anda tidak perlu memahami urusan mesin mobil. Cukup hubungi kami, biar inspektor kami yang bekerja keras
+          memastikan kelayakannya.
+        </p>
+      </div>
+
+      <!-- 3 Steps Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8 relative">
+
+        <!-- Step 1 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl relative flex flex-col gap-5 sm:gap-6">
+          <div
+            class="absolute -top-6 left-8 h-12 w-12 rounded-xl bg-gradient-to-br from-brand-red to-brand-redLight flex items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-red/35">
+            01
+          </div>
+          <div class="pt-4">
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Jadwalkan di WhatsApp</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Hubungi CS kami di WhatsApp. Kirimkan link iklan mobil bekas/lokasi mobil, lalu pilih jadwal & paket
+              inspeksi yang Anda butuhkan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl relative flex flex-col gap-5 sm:gap-6">
+          <div
+            class="absolute -top-6 left-8 h-12 w-12 rounded-xl bg-gradient-to-br from-brand-red to-brand-redLight flex items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-red/35">
+            02
+          </div>
+          <div class="pt-4">
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Inspektur Cepat Meluncur</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Inspektur bersertifikat kami langsung mendatangi lokasi mobil di Bandung Raya. Mobil akan dicek menyeluruh
+              selama 60-90 menit. Anda tidak wajib hadir!
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl relative flex flex-col gap-5 sm:gap-6">
+          <div
+            class="absolute -top-6 left-8 h-12 w-12 rounded-xl bg-gradient-to-br from-brand-red to-brand-redLight flex items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-red/35">
+            03
+          </div>
+          <div class="pt-4">
+            <h3 class="font-heading font-bold text-xl text-white mb-2">Laporan Digital (2 Jam)</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Dapatkan laporan PDF interaktif berisi detail 150+ titik kondisi, 100+ foto HD, serta estimasi biaya
+              perbaikan dan kesimpulan akhir Go/No-Go layak beli.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mid-section CTA to WhatsApp -->
+      <div class="mt-10 sm:mt-16 text-center">
+        <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20tertarik%20untuk%20pesan%20jasa%20inspeksi%20mobil%20bekas.%20Bagaimana%20prosedur%20booking%20jadwalnya%20ya%3F"
+          target="_blank"
+          class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-red hover:to-brand-orange text-white font-extrabold text-base md:text-lg transition-all duration-300 gap-3 shadow-lg shadow-brand-red/25 hover:scale-[1.03]">
+          <!-- WhatsApp Icon -->
+          <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+            <path
+              d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.485.002 9.948-4.463 9.95-9.953.002-2.659-1.03-5.16-2.906-7.038A9.85 9.85 0 0 0 12.008 1.54c-5.485 0-9.95 4.464-9.952 9.955-.001 1.632.493 3.224 1.429 4.78l-.986 3.6 3.692-.969zm10.748-6.196c-.276-.139-1.637-.808-1.89-.9-.253-.093-.437-.139-.621.139-.184.277-.713.9-.874 1.085-.16.186-.322.208-.598.069-.276-.139-1.168-.431-2.225-1.374-.822-.733-1.377-1.639-1.538-1.916-.16-.277-.018-.427.12-.564.124-.123.276-.323.414-.485.137-.162.184-.277.276-.462.092-.185.046-.347-.023-.486-.069-.139-.621-1.498-.85-2.051-.223-.538-.448-.465-.621-.474-.16-.008-.344-.01-.529-.01-.184 0-.483.069-.736.347-.253.277-.966.944-.966 2.3 0 1.357.989 2.668 1.127 2.853.138.185 1.947 2.973 4.717 4.168.659.284 1.173.454 1.573.581.662.21 1.265.18 1.742.109.531-.079 1.637-.67 1.867-1.319.23-.648.23-1.204.161-1.319-.069-.115-.253-.185-.529-.324z" />
+          </svg>
+          Hubungi CS Untuk Jadwalkan Inspeksi
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- APA SAJA YANG DICEK SECTION (Grid Ikon / Poin Inspeksi) -->
+  <section id="poincek" class="py-14 sm:py-20 bg-slate-950 border-t border-slate-900/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">150+ Titik Pemeriksaan</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          Kami Menguliti Kondisi Mobil Luar & Dalam
+        </h2>
+        <p class="text-slate-400">
+          Setiap detail diperiksa secara saksama menggunakan standar manual operasional mekanik senior yang ketat dan
+          alat deteksi digital presisi.
+        </p>
+      </div>
+
+      <!-- Categories Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
+
+        <!-- Cat 1: Mesin -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- Engine Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">1. Mesin & Transmisi</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Pemeriksaan menyeluruh pada area kompartemen dapur pacu untuk meminimalisir resiko kegagalan mekanikal
+            berat.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Kebocoran oli mesin, transmisi, & minyak rem</li>
+            <li class="flex items-center gap-2">✓ Kondisi visual & ketegangan v-belt</li>
+            <li class="flex items-center gap-2">✓ Uji kesehatan baterai/aki & altenator pengisian</li>
+            <li class="flex items-center gap-2">✓ Suara kasar & getaran abnormal mesin</li>
+            <li class="flex items-center gap-2">✓ Perpindahan gigi transmisi (matic/manual)</li>
+          </ul>
+        </div>
+
+        <!-- Cat 2: Sasis & Bodi -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- Shield Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">2. Sasis & Bodi Utama</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Uji struktur utama mobil guna menjamin keselamatan berkendara di jalan raya serta mendeteksi bekas tabrakan
+            fatal.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Sasis apron utama & pilar sasis bodi (A, B, C)</li>
+            <li class="flex items-center gap-2">✓ Ketebalan cat menggunakan Coating Thickness Gauge</li>
+            <li class="flex items-center gap-2">✓ Deteksi las-lasan sambungan rahasia (rekondisi)</li>
+            <li class="flex items-center gap-2">✓ Celah/gap antar panel bodi (ketepatan presisi)</li>
+            <li class="flex items-center gap-2">✓ Kondisi kaca depan & samping dari keretakan</li>
+          </ul>
+        </div>
+
+        <!-- Cat 3: Deteksi Banjir -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- Water Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 9.172V5L8 4z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">3. Deteksi Bekas Banjir</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Pemeriksaan saksama untuk melacak sisa kotoran lumpur dan korosi yang mengancam ECU serta kenyamanan kabin.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Karat pada baut dasar jok & rel kursi</li>
+            <li class="flex items-center gap-2">✓ Aroma jamur/apek abnormal di dalam karpet dasar</li>
+            <li class="flex items-center gap-2">✓ Kerak tanah/lumpur di dalam celah karet pintu</li>
+            <li class="flex items-center gap-2">✓ Korosi/karat putih pada kabel di kolong dasbor</li>
+            <li class="flex items-center gap-2">✓ Kondisi fungsi sabuk pengaman (retractor check)</li>
+          </ul>
+        </div>
+
+        <!-- Cat 4: Kelistrikan & OBD -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- OBD Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">4. Kelistrikan & Scanner OBD</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Menggunakan alat pemindai OBD II untuk melacak kode error sensor mesin, transmisi, airbag, & kelistrikan
+            mobil.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Uji OBD II Scanner ECU mobil</li>
+            <li class="flex items-center gap-2">✓ Kesehatan sensor mesin & airbag indicator</li>
+            <li class="flex items-center gap-2">✓ Kondisi fungsional tombol power window & lock</li>
+            <li class="flex items-center gap-2">✓ Pemeriksaan blower AC & hembusan dingin evaporator</li>
+            <li class="flex items-center gap-2">✓ Seluruh sistem lampu eksterior & interior</li>
+          </ul>
+        </div>
+
+        <!-- Cat 5: Kolong Kaki-kaki -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- Wrench Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">5. Kolong & Kaki-kaki</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Pengecekan suspensi, karet bushing, kebocoran damper kolong guna kenyamanan laju & stabilitas berkendara.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Kondisi shockbreaker depan & belakang (kebocoran)</li>
+            <li class="flex items-center gap-2">✓ Karet tierod, balljoint, & bushing arm</li>
+            <li class="flex items-center gap-2">✓ Kebocoran oli pada bagian bawah rack steering</li>
+            <li class="flex items-center gap-2">✓ Kondisi ketebalan & tahun produksi keempat ban</li>
+            <li class="flex items-center gap-2">✓ Kampas rem depan & belakang</li>
+          </ul>
+        </div>
+
+        <!-- Cat 6: Test Drive & Dokumen -->
+        <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col gap-5">
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 rounded-xl bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0 shadow-lg">
+              <!-- Test drive Icon -->
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-white">6. Test Drive & Dokumen</h3>
+          </div>
+          <p class="text-sm text-slate-400">
+            Melakukan uji jalan dinamis dan validasi fisik surat-surat kendaraan untuk keabsahan legalitas & kenyamanan
+            jalan.
+          </p>
+          <ul class="space-y-2.5 text-xs text-slate-300 border-t border-slate-900 pt-4 mt-auto">
+            <li class="flex items-center gap-2">✓ Uji jalan (bunyi dengung, setir lari kiri/kanan)</li>
+            <li class="flex items-center gap-2">✓ Performa pengereman & kestabilan suspensi aktif</li>
+            <li class="flex items-center gap-2">✓ Keselarasan nomor rangka & nomor mesin ke BPKB & STNK</li>
+            <li class="flex items-center gap-2">✓ Status pajak jalan & keaslian dokumen</li>
+            <li class="flex items-center gap-2">✓ Kelengkapan kunci serep, dongkrak, & ban cadangan</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KENAPA PAKAI INSPECTPRO SECTION (USP & Netralitas) -->
+  <section id="keunggulan" class="py-14 sm:py-20 relative bg-brand-navy/35 overflow-hidden">
+    <div
+      class="absolute bottom-1/4 right-1/4 w-[300px] h-[300px] rounded-full bg-brand-red/5 blur-[90px] pointer-events-none">
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Grid Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+
+        <!-- Left Side: Copywriting -->
+        <div class="lg:col-span-6">
+          <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">Mengapa Memilih
+            Kami?</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-6">
+            Pihak Ketiga Independen. <br>
+            Kami 100% Memihak Anda!
+          </h2>
+
+          <div class="space-y-6">
+            <!-- USP 1 -->
+            <div class="flex gap-4">
+              <div
+                class="h-10 w-10 rounded-lg bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-white mb-1">Murni Independen (Anti Main Mata)</h4>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Kami tidak memiliki showroom, tidak menjual mobil bekas, & tidak menerima komisi/kickback dari
+                  dealer/makelar. Hasil inspeksi kami sampaikan sejujur-jujurnya sesuai fakta lapangan.
+                </p>
+              </div>
+            </div>
+
+            <!-- USP 2 -->
+            <div class="flex gap-4">
+              <div
+                class="h-10 w-10 rounded-lg bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-white mb-1">Inspektur Mekanik Resmi Berpengalaman</h4>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Mekanik kami memiliki sertifikasi kompetensi otomotif tingkat lanjut & berpengalaman bertahun-tahun di
+                  bengkel resmi brand terkemuka (Toyota, Honda, BMW).
+                </p>
+              </div>
+            </div>
+
+            <!-- USP 3 -->
+            <div class="flex gap-4">
+              <div
+                class="h-10 w-10 rounded-lg bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight shrink-0">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-white mb-1">Laporan PDF Interaktif Mudah Dipahami</h4>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Tidak perlu ahli mesin untuk membaca laporan kami. Dilengkapi kesimpulan ringkasan "Rekomendasi Go /
+                  No-Go" yang sangat jelas bagi orang awam.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: visual graphic details -->
+        <div class="lg:col-span-6 flex items-center justify-center">
+          <div
+            class="w-full max-w-md relative bg-gradient-to-br from-slate-900 to-brand-card p-8 rounded-2xl border border-slate-800 shadow-2xl">
+            <!-- Glowing light overlay -->
+            <div
+              class="absolute -top-1 -left-1 w-20 h-20 bg-gradient-to-br from-brand-red to-transparent opacity-20 blur-md">
+            </div>
+
+            <h4 class="font-heading font-extrabold text-xl text-white mb-6 flex items-center gap-2">
+              <span class="h-2 w-2 rounded-full bg-brand-redLight"></span>
+              Alat Kerja Standar Profesional Kami
+            </h4>
+
+            <ul class="space-y-5 text-sm">
+              <li class="flex items-start gap-4">
+                <span
+                  class="h-8 w-8 rounded-lg bg-slate-950 flex items-center justify-center text-slate-300 font-bold shrink-0 border border-slate-800 text-xs">01</span>
+                <div>
+                  <strong class="text-white">OBD II Diagnostic Scanner:</strong>
+                  <p class="text-xs text-slate-400 mt-1">Membaca langsung dari modul komputer ECU mobil guna mendeteksi
+                    kode kerusakan sensor kelistrikan tersembunyi.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span
+                  class="h-8 w-8 rounded-lg bg-slate-950 flex items-center justify-center text-slate-300 font-bold shrink-0 border border-slate-800 text-xs">02</span>
+                <div>
+                  <strong class="text-white">Coating Thickness Gauge:</strong>
+                  <p class="text-xs text-slate-400 mt-1">Mengukur ketebalan mikron cat bodi eksterior mobil untuk
+                    melacak letak dempul tebal bekas tabrakan hebat.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span
+                  class="h-8 w-8 rounded-lg bg-slate-950 flex items-center justify-center text-slate-300 font-bold shrink-0 border border-slate-800 text-xs">03</span>
+                <div>
+                  <strong class="text-white">Digital Battery Load Tester:</strong>
+                  <p class="text-xs text-slate-400 mt-1">Menganalisa sisa kapasitas pengisian (SoC) & tingkat kesehatan
+                    (SoH) baterai aki secara presisi.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BUKTI & ULASAN SECTION (Social Proof) -->
+  <section class="py-14 sm:py-20 bg-slate-950 border-y border-slate-900/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">Ulasan Klien Kami</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          Lebih Dari 1,200 Pembeli Mobil Bekas Terselamatkan!
+        </h2>
+        <p class="text-slate-400">
+          Ulasan jujur dari para klien yang telah menggunakan jasa InspectPro untuk mewujudkan mimpi memiliki mobil
+          idaman yang sehat walafiat.
+        </p>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8">
+
+        <!-- Testi 1 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-5 sm:gap-6">
+          <div class="flex flex-col gap-3">
+            <!-- Stars -->
+            <div class="flex text-amber-500 gap-1">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-sm text-slate-300 italic leading-relaxed">
+              "Sangat terselamatkan! Kemarin hampir deal beli Honda Jazz di salah satu showroom bodi mulus. Pas dicek
+              sama tim InspectPro, ternyata sasis apron depan bekas dilas ulang karena pernah nubruk tiang. Showroom
+              langsung terdiam pas ditunjukin laporannya. Batal beli, cari aman!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-900 pt-4">
+            <div
+              class="h-10 w-10 rounded-full bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight font-extrabold text-sm">
+              AR
+            </div>
+            <div class="flex flex-col">
+              <span class="text-sm font-bold text-white">Arya Rosadi</span>
+              <span class="text-[10px] text-slate-500">Cek Honda Jazz 2017 - Bandung</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testi 2 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-5 sm:gap-6 border-brand-red/20">
+          <div class="flex flex-col gap-3">
+            <!-- Stars -->
+            <div class="flex text-amber-500 gap-1">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-sm text-slate-300 italic leading-relaxed">
+              "Pelayanan luar biasa cepat & praktis. Saya posisi kerja di luar kota, mobil incaran di daerah Soreang
+              Bandung. Cukup pesan lewat WA, inspektor langsung meluncur sendiri ke lokasi. Laporan PDF dikirim via WA
+              lengkap dengan 120 foto detail. Sangat direkomendasikan!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-900 pt-4">
+            <div
+              class="h-10 w-10 rounded-full bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight font-extrabold text-sm">
+              DN
+            </div>
+            <div class="flex flex-col">
+              <span class="text-sm font-bold text-white">Diana Novita</span>
+              <span class="text-[10px] text-slate-500">Cek Toyota Avanza 2019 - Bandung Barat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testi 3 -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between gap-5 sm:gap-6">
+          <div class="flex flex-col gap-3">
+            <!-- Stars -->
+            <div class="flex text-amber-500 gap-1">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-sm text-slate-300 italic leading-relaxed">
+              "Laporan PDF-nya gampang banget dibaca orang awam kayak saya. Di bagian akhir ada ringkasan Go or No-Go
+              lengkap dengan estimasi biaya perbaikan kaki-kaki yang harus diganti. Sukses saya pakai buat nego harga ke
+              penjual dapet diskon Rp 4 Juta! Makasih InspectPro."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 border-t border-slate-900 pt-4">
+            <div
+              class="h-10 w-10 rounded-full bg-red-950/40 border border-brand-red/30 flex items-center justify-center text-brand-redLight font-extrabold text-sm">
+              BP
+            </div>
+            <div class="flex flex-col">
+              <span class="text-sm font-bold text-white">Bambang Pratama</span>
+              <span class="text-[10px] text-slate-500">Cek Pajero Sport 2016 - Cimahi</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HARGA & PAKET SECTION -->
+  <section id="harga" class="py-14 sm:py-20 relative bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">Daftar Harga
+          Transparan</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          Biaya Kecil Untuk Perlindungan Besar
+        </h2>
+        <p class="text-slate-400">
+          Pilih paket inspeksi yang paling pas untuk kebutuhan perlindungan keuangan pembelian mobil Anda. Tanpa ada
+          biaya tambahan fiktif tersembunyi!
+        </p>
+      </div>
+
+      <!-- Price Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+
+        <!-- Paket 1: Starter -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between border-slate-800 bg-slate-900/20">
+          <div class="flex flex-col gap-6">
+            <div>
+              <span class="text-xs text-slate-400 font-bold uppercase tracking-wider">Untuk Cek Struktur Utama</span>
+              <h3 class="font-heading font-extrabold text-2xl text-white mt-1">Paket Starter</h3>
+            </div>
+
+            <div class="flex items-baseline gap-1">
+              <span class="text-xs text-slate-400">Rp</span>
+              <span class="text-4xl font-heading font-black text-white">350.000</span>
+            </div>
+
+            <p class="text-xs text-slate-400">Fokus utama melacak bekas tabrakan fatal di sasis & bodi luar serta
+              sisa-sisa indikator terendam banjir.</p>
+
+            <hr class="border-slate-900">
+
+            <ul class="space-y-3.5 text-xs text-slate-300">
+              <li class="flex items-center gap-2">✓ Cek Ketebalan Cat Bodi (Dempul)</li>
+              <li class="flex items-center gap-2">✓ Cek Apron & Sasis Utama Pilar</li>
+              <li class="flex items-center gap-2">✓ Deteksi Bekas Terendam Banjir</li>
+              <li class="flex items-center gap-2">✓ Kelengkapan Fisik BPKB & STNK</li>
+              <li class="flex items-center gap-2 text-slate-500">✕ Scanner Komputer OBD II</li>
+              <li class="flex items-center gap-2 text-slate-500">✕ Test Drive Jalanan Dinamis</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-4">
+            <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20ingin%20booking%20Paket%20Starter%20%28Rp%20350rb%29%20untuk%20inspeksi%20mobil%20bekas.%20Mohon%20info%20ketersediaan%20jadwal%20terdekat."
+              target="_blank"
+              class="w-full text-center py-3 bg-slate-900 border border-slate-700/80 hover:border-brand-red/40 text-slate-300 hover:text-white text-sm font-bold rounded-xl block transition-all duration-300">
+              Pesan Paket Starter
+            </a>
+          </div>
+        </div>
+
+        <!-- Paket 2: Premium (Paling Populer) -->
+        <div
+          class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between border-brand-red/40 bg-slate-900/60 relative glow-red md:scale-105">
+          <!-- Popular Badge -->
+          <div
+            class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-brand-red to-brand-redLight text-white font-heading font-extrabold text-[10px] uppercase tracking-wider shadow-lg shadow-brand-red/35">
+            PILIHAN TERLARIS
+          </div>
+
+          <div class="flex flex-col gap-6">
+            <div>
+              <span class="text-xs text-brand-redLight font-extrabold uppercase tracking-wider">Cek Mesin + Kelistrikan
+                Lengkap</span>
+              <h3 class="font-heading font-extrabold text-2xl text-white mt-1">Paket Premium</h3>
+            </div>
+
+            <div class="flex items-baseline gap-1">
+              <span class="text-xs text-brand-redLight font-bold">Rp</span>
+              <span class="text-4xl font-heading font-black text-white">500.000</span>
+            </div>
+
+            <p class="text-xs text-slate-300">Rekomendasi terbaik! Menjamin keamanan struktural mobil & pemindaian
+              sensor ECU kelistrikan secara mendalam.</p>
+
+            <hr class="border-slate-800">
+
+            <ul class="space-y-3.5 text-xs text-slate-200">
+              <li class="flex items-center gap-2">✓ <strong>Semua Fitur Paket Starter</strong></li>
+              <li class="flex items-center gap-2">✓ Pemindaian Komputer OBD II Scanner</li>
+              <li class="flex items-center gap-2">✓ Cek Kebocoran Oli Mesin & Transmisi</li>
+              <li class="flex items-center gap-2">✓ Cek Sistem Pengapian & Baterai Aki</li>
+              <li class="flex items-center gap-2">✓ Cek Fungsi AC & Sistem Infotainment</li>
+              <li class="flex items-center gap-2">✓ Pengecekan Sistem Kaki-kaki Suspensi</li>
+              <li class="flex items-center gap-2 text-slate-500">✕ Test Drive Jalanan Dinamis</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-4">
+            <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20ingin%20booking%20Paket%20Premium%20%28Rp%20500rb%29%20untuk%20inspeksi%20mobil%20bekas.%20Mohon%20info%20ketersediaan%20jadwal%20terdekat."
+              target="_blank"
+              class="w-full text-center py-3 bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-red hover:to-brand-orange text-white text-sm font-extrabold rounded-xl block transition-all duration-300 glow-orange">
+              Pesan Paket Premium
+            </a>
+          </div>
+        </div>
+
+        <!-- Paket 3: Complete -->
+        <div class="glass-card p-5 sm:p-8 rounded-2xl flex flex-col justify-between border-slate-800 bg-slate-900/20">
+          <div class="flex flex-col gap-6">
+            <div>
+              <span class="text-xs text-slate-400 font-bold uppercase tracking-wider">Perlindungan Maksimal &
+                Bergaransi</span>
+              <h3 class="font-heading font-extrabold text-2xl text-white mt-1">Paket Complete</h3>
+            </div>
+
+            <div class="flex items-baseline gap-1">
+              <span class="text-xs text-slate-400">Rp</span>
+              <span class="text-4xl font-heading font-black text-white">750.000</span>
+            </div>
+
+            <p class="text-xs text-slate-400">Paket terlengkap tanpa kompromi. Dilengkapi uji jalan dinamis dan
+              pendampingan kalkulasi estimasi perbaikan mekanik.</p>
+
+            <hr class="border-slate-900">
+
+            <ul class="space-y-3.5 text-xs text-slate-300">
+              <li class="flex items-center gap-2">✓ <strong>Semua Fitur Paket Premium</strong></li>
+              <li class="flex items-center gap-2">✓ Uji Jalan Dinamis (Test Drive)</li>
+              <li class="flex items-center gap-2">✓ Estimasi Detail Rincian Biaya Servis</li>
+              <li class="flex items-center gap-2">✓ Konsultasi Telepon Pembelian Mobil</li>
+              <li class="flex items-center gap-2">✓ Prioritas Waktu Booking Jadwal Cepat</li>
+              <li class="flex items-center gap-2">✓ Laporan PDF Interaktif + 150+ Foto HD</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-4">
+            <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20ingin%20booking%20Paket%20Complete%20%28Rp%20750rb%29%20untuk%20inspeksi%20mobil%20bekas.%20Mohon%20info%20ketersediaan%20jadwal%20terdekat."
+              target="_blank"
+              class="w-full text-center py-3 bg-slate-900 border border-slate-700/80 hover:border-brand-red/40 text-slate-300 hover:text-white text-sm font-bold rounded-xl block transition-all duration-300">
+              Pesan Paket Complete
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ SECTION (Accordion Interaktif) -->
+  <section id="faq" class="py-14 sm:py-20 relative bg-brand-navy/35 border-t border-slate-900/60">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Header -->
+      <div class="text-center mb-16">
+        <span class="text-xs text-brand-redLight uppercase tracking-widest font-extrabold">Pertanyaan Umum</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          Masih Punya Pertanyaan?
+        </h2>
+        <p class="text-slate-400">
+          Berikut adalah jawaban atas beberapa kebingungan yang paling sering ditanyakan calon pembeli mobil bekas di
+          Bandung Raya.
+        </p>
+      </div>
+
+      <!-- FAQ Accordions -->
+      <div class="space-y-4">
+
+        <!-- FAQ 1 -->
+        <div class="glass-card rounded-xl overflow-hidden transition-all duration-200">
+          <button onclick="toggleFaq(1)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-sm sm:text-base text-white hover:text-brand-redLight transition-colors focus:outline-none">
+            <span>Apakah saya wajib hadir di lokasi inspeksi mobil bekas?</span>
+            <span id="faq-icon-1"
+              class="text-lg text-brand-redLight font-extrabold transition-transform duration-300">+</span>
+          </button>
+          <div id="faq-answer-1" class="faq-answer px-6">
+            <p class="text-xs sm:text-sm text-slate-400 pb-5 leading-relaxed">
+              **Tidak wajib hadir.** Banyak klien kami yang berada di luar kota atau sibuk bekerja mempercayakan
+              sepenuhnya pada tim kami. Inspektur kami akan mendatangi lokasi mobil bekas sendiri, berkoordinasi dengan
+              pihak penjual, dan langsung mengirimkan laporan hasil cek berbentuk PDF beserta ratusan foto HD langsung
+              ke nomor WhatsApp Anda hari itu juga.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="glass-card rounded-xl overflow-hidden transition-all duration-200">
+          <button onclick="toggleFaq(2)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-sm sm:text-base text-white hover:text-brand-redLight transition-colors focus:outline-none">
+            <span>Bagaimana jika hasil cek inspektor ternyata kondisi mobilnya buruk?</span>
+            <span id="faq-icon-2"
+              class="text-lg text-brand-redLight font-extrabold transition-transform duration-300">+</span>
+          </button>
+          <div id="faq-answer-2" class="faq-answer px-6">
+            <p class="text-xs sm:text-sm text-slate-400 pb-5 leading-relaxed">
+              **Justru itulah gunanya InspectPro!** Mengetahui mobil dalam keadaan jelek/rusak berat sebelum dibeli
+              adalah penyelamatan keuangan terbesar Anda. Anda terselamatkan dari kerugian puluhan juta rupiah. Anda
+              bisa membatalkan transaksi dengan aman, atau menggunakan rincian kerusakan kami sebagai modal berharga
+              untuk menegosiasikan potongan harga yang signifikan ke pihak penjual/showroom.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="glass-card rounded-xl overflow-hidden transition-all duration-200">
+          <button onclick="toggleFaq(3)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-sm sm:text-base text-white hover:text-brand-redLight transition-colors focus:outline-none">
+            <span>Berapa lama proses inspeksi mobil hingga laporannya terkirim?</span>
+            <span id="faq-icon-3"
+              class="text-lg text-brand-redLight font-extrabold transition-transform duration-300">+</span>
+          </button>
+          <div id="faq-answer-3" class="faq-answer px-6">
+            <p class="text-xs sm:text-sm text-slate-400 pb-5 leading-relaxed">
+              Proses pemeriksaan fisik mobil di lokasi membutuhkan waktu sekitar **60 hingga 90 menit** demi keakuratan
+              mutlak. Setelah pemeriksaan selesai, tim analis kami akan menyusun laporan digital interaktif. Hasil
+              rincian laporan PDF & tautan foto-foto HD akan terkirim maksimal **2 jam setelah inspeksi selesai** lewat
+              WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="glass-card rounded-xl overflow-hidden transition-all duration-200">
+          <button onclick="toggleFaq(4)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-sm sm:text-base text-white hover:text-brand-redLight transition-colors focus:outline-none">
+            <span>Kota/kabupaten mana saja cakupan area layanan InspectPro?</span>
+            <span id="faq-icon-4"
+              class="text-lg text-brand-redLight font-extrabold transition-transform duration-300">+</span>
+          </button>
+          <div id="faq-answer-4" class="faq-answer px-6">
+            <p class="text-xs sm:text-sm text-slate-400 pb-5 leading-relaxed">
+              Saat ini kami melayani seluruh area **Bandung Raya dan sekitarnya**, meliputi seluruh wilayah Bandung
+              Kota, Kabupaten Bandung (Soreang, Banjaran, Rancaekek), Kabupaten Bandung Barat (Lembang, Padalarang),
+              serta Kota Cimahi.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 text-center">
+        <p class="text-sm text-slate-400">
+          Punya pertanyaan spesifik lainnya?
+          <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20mau%20tanya-tanya%20dulu%20mengenai%20jasa%20inspeksi%20mobil%20bekas%20di%20area%20Bandung%20Raya."
+            target="_blank"
+            class="text-brand-redLight hover:text-red-400 underline font-semibold transition-colors duration-200">
+            Tanyakan langsung ke CS kami via WhatsApp
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA SECTION (Urgensi + CTA) -->
+  <section class="py-16 sm:py-24 relative overflow-hidden bg-slate-950 border-t border-slate-900/60">
+    <!-- background visual light gradient -->
+    <div
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] sm:w-[600px] h-[300px] sm:h-[400px] rounded-full bg-brand-red/10 blur-[90px] pointer-events-none">
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
+      <span
+        class="inline-flex px-3 py-1 rounded bg-brand-red/20 text-brand-redLight text-xs font-bold uppercase mb-4 border border-brand-red/35 pulse-effect">
+        KUOTA HARIAN TERBATAS
+      </span>
+
+      <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white mb-6 leading-tight">
+        Jangan Ambil Resiko Rugi Puluhan Juta. <br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-redLight to-brand-orange">Booking
+          Inspektor Anda Sekarang!</span>
+      </h2>
+
+      <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mb-10">
+        Mobil incaran Anda bisa jadi terjual ke orang lain besok, atau justru dibeli dalam kondisi bermasalah jika
+        buru-buru. Amankan langkah investasi mobil Anda sekarang bersama InspectPro.
+      </p>
+
+      <!-- Main Glowing CTA -->
+      <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20tertarik%20untuk%20pesan%20jasa%20inspeksi%20mobil%20bekas.%20Bagaimana%20prosedur%20booking%20jadwalnya%20ya%3F"
+        target="_blank"
+        class="w-full sm:w-auto inline-flex items-center justify-center px-10 py-5 rounded-xl bg-gradient-to-r from-brand-red to-brand-orange hover:from-brand-red hover:to-brand-orange text-white text-lg font-heading font-black tracking-wide transition-all duration-300 gap-3.5 glow-orange transform hover:scale-[1.03] active:scale-[0.98]">
+        <!-- WhatsApp Icon -->
+        <svg class="h-6 w-6 fill-current text-white" viewBox="0 0 24 24">
+          <path
+            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.485.002 9.948-4.463 9.95-9.953.002-2.659-1.03-5.16-2.906-7.038A9.85 9.85 0 0 0 12.008 1.54c-5.485 0-9.95 4.464-9.952 9.955-.001 1.632.493 3.224 1.429 4.78l-.986 3.6 3.692-.969zm10.748-6.196c-.276-.139-1.637-.808-1.89-.9-.253-.093-.437-.139-.621.139-.184.277-.713.9-.874 1.085-.16.186-.322.208-.598.069-.276-.139-1.168-.431-2.225-1.374-.822-.733-1.377-1.639-1.538-1.916-.16-.277-.018-.427.12-.564.124-.123.276-.323.414-.485.137-.162.184-.277.276-.462.092-.185.046-.347-.023-.486-.069-.139-.621-1.498-.85-2.051-.223-.538-.448-.465-.621-.474-.16-.008-.344-.01-.529-.01-.184 0-.483.069-.736.347-.253.277-.966.944-.966 2.3 0 1.357.989 2.668 1.127 2.853.138.185 1.947 2.973 4.717 4.168.659.284 1.173.454 1.573.581.662.21 1.265.18 1.742.109.531-.079 1.637-.67 1.867-1.319.23-.648.23-1.204.161-1.319-.069-.115-.253-.185-.529-.324z" />
+        </svg>
+        <span>Hubungi WhatsApp Sekarang</span>
+      </a>
+
+      <div class="mt-6 text-slate-400 text-xs flex items-center gap-2.5">
+        <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+        <span>2 Slot Inspektur Tersedia Hari Ini untuk Bandung Raya</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-auto bg-[#030408] border-t border-slate-900/90 py-10 sm:py-12 pb-24 sm:pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pb-10">
+
+        <!-- Info Brand (Matches Client Logo) -->
+        <div class="md:col-span-5 flex flex-col gap-4">
+          <a href="#hero" class="flex items-center gap-3">
+            <div class="h-8 w-auto flex items-center shrink-0">
+              <!-- Inline SVG Logogram from client -->
+              <svg class="h-6 w-auto" viewBox="0 0 824.46 392.59" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#FFFFFF"
+                  d="M281.12,231.72c1.99-2.68,4.59-5.23,7.37-7.69l86.66-13.07c9.15-1.38,15.38-6.24,21.23-12.91l18.98-21.62c-29.69,4.65-57.91,9.57-86.61,15.86l-35,9.14c-8.71,2.28-16.28,7.01-21.96,13.94l-22.94,27.98,93.16-3.69,46.09-2.29c4.1-.2,7.81-1.11,12.14.01-57.98,9.5-115.91,16.86-174.65,23.47l-13.05,6.61c14.06-22.77,28.8-44.08,45.56-64.78-58.89-3.95-117-5.44-175.77-3.32l-43.99,2.45,12.42,62.04c-4.93-4.96-9.15-7.73-15.25-9.47-10.74-3.06-20.46-6.79-30.13-12.41l-1.36,70.78c-3.75-25.09-4.1-50.34-3.29-76.17l9.91-13.88c3.9,8.41,14.62,13.42,23.58,16.47l-9.79-39.49c-1.9-7.67.41-14.55,5.95-20.03,11.69-11.55,25.79-19.52,41.28-25.56,45.02-17.57,95.51-25.67,143.35-33.28l6.41-5.71c-4.98-1.15-9.41-2.16-13.39-4.46-.11-16.5,17.83-21.05,34.11-22.13l1.97,3.45c21.96-20.44,44.54-38.57,69.58-54.46,20.02-12.7,41.01-20.65,64.36-24.74,23.85-4.18,46.68-6.75,70.99-8.91,39.96-3.56,78.76-4.78,118.8-3.12,21.01.87,40.64,1.85,61.31,4.8,37.75,5.39,72.29,19.5,103.08,41.82,16.15,11.71,30.19,24.59,44.34,38.72,4.48,4.48,10.95,5.22,16.3,8.92l-21.66-4.58c-3.35-.71-6.38-2.77-8.89-5.21-20.68-20.13-43.52-36.9-69.83-48.95-22.82-10.46-46.49-17.28-71.47-18-35.46-1.03-46.09,26.36-61.62,53.94-10.58,3.88-19.98,8.42-29.61,14.51l9.52-17.54c7.58-13.98,15.22-27.43,24.4-40.43l10.88-12.57c-54.05-2.81-107.38-1.61-161.04,4.14-19.53,2.09-37.78,4.75-56.71,9.17-9.07,2.12-17.33,5.09-25.56,9.62-23.68,13.02-44.86,28.79-65.11,46.73l-33.49,32.13c56.33-4.66,110.56-8.16,166.31-8.2l105.4-.08-4.88,6.06-123.16,9.38-70.26,5.9c-35.68,2.99-70.12,7.72-105.26,14.41-40.58,7.72-88.41,22.05-120.07,49.3l79.88.66,81.52,3.52,19.95.78c35.99-12.46,71.8-22.05,109.15-29.75,31.62-6.52,62.31-11.91,95.21-13.89-10.77,6.87-20.71,13.74-28.25,23.93l-20.79,28.09c-6.68,9.02-14.88,14.85-26.45,15.91l-109.82,7.76Z" />
+                <path fill="#FFFFFF"
+                  d="M713.31,138.49c24.53,41.19,23.9,94.93-.02,137.58l15.02,13.23-15.63,18.92-13.58-12.15c-15.91,16.96-34.13,29.05-55.65,36.05-58.27,18.95-121.97-7.79-149.44-62.64-18.69-37.32-18.83-81.41-1.76-119.04,16.08-35.45,47.55-60.7,82.41-69.41,41.72-10.43,82.9.05,114.03,27.4l-14.22,14.93c-38.59-33.58-94.9-34.94-134.59-2.35-32.38,26.59-46.89,69.62-38.05,110.68,8.36,38.84,35.78,70.44,74.13,81.89,43.74,13.06,92.16-4.14,117.19-42.55,22.26-34.16,24.36-78.11,8.02-114.52l12.14-18.01Z" />
+                <path fill="#ED0000"
+                  d="M525.97,203.02c-.79-.86-2.43-3.09-1.68-3.58l3.41-2.2,25.67-.06,41.4,29.14,117.1-125.18c7.76-7.38,13.65-14.68,22.9-21.73-13.91,24.39-27.97,47.97-44.16,71.26l-87.2,125.39c-3.95,5.68-11.43,1.26-14.58-2.3l-51.08-57.81-11.79-12.92Z" />
+                <path fill="#FFFFFF"
+                  d="M59.88,308.87c-8.26-.33-14.8,1.98-19.86,7.52l-18.51,20.3,108.78,8.87,125.72,8.04,10.23.72c6.14.43,12.38-.06,17.91,1.22-72.8.12-144.37-1.99-216.72-6.91l-55.7-5.27c-4.57-.43-8.78-3.22-11.73-6.66,2.87-3.93,7-6.36,9.3-9.96l16.44-25.81c2.35-3.7,8.85-5.74,13.7-5.54l183.45,7.59c11.9.49,21.67,3.2,31.27,9.68l29.25,19.73c5.5,3.71,11.85,6.09,18.73,6.47l73.87,4.16,8.11,1.26c-34.83,2.31-69.51,4.47-104.89,5-13.22.2-24.85-3.02-35.41-10.31l-19.49-13.46c-9.91-6.84-19.62-10.89-32.05-11.38l-132.4-5.23Z" />
+                <path fill="#ED0000"
+                  d="M811.63,388.28c-5.57,6.84-14.23,4.69-20.22-.51l-78.99-68.7c-2.78-2.41.58-6.87,2.01-8.62l17.11-20.91c2.95-3.6,7.93-.26,10.48,1.92l78.09,66.69c5.45,4.66,5.66,12.76,1.27,18.15l-9.76,11.98Z" />
+              </svg>
+            </div>
+            <span class="font-heading font-extrabold text-lg tracking-tight text-white">Inspect<span
+                class="text-brand-red">Pro</span></span>
+          </a>
+          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+            InspectPro Indonesia adalah penyedia jasa inspeksi mobil bekas independen tepercaya di Bandung Raya. Kami
+            berkomitmen memberikan laporan objektif 100% netral tanpa intervensi pihak manapun.
+          </p>
+        </div>
+
+        <!-- Info Area -->
+        <div class="md:col-span-4 flex flex-col gap-4">
+          <h5 class="font-heading font-bold text-sm uppercase text-slate-200 tracking-wider">Cakupan Area Layanan</h5>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Seluruh wilayah **Bandung Raya & sekitarnya**, termasuk Bandung Kota, Kabupaten Bandung (Soreang,
+            Rancaekek), Lembang, Cimahi, dan Padalarang.
+          </p>
+          <span class="text-[10px] text-brand-redLight font-semibold">● Layanan Buka Setiap Hari: 08.00 - 18.00
+            WIB</span>
+        </div>
+
+        <!-- Info Kontak -->
+        <div class="md:col-span-3 flex flex-col gap-4">
+          <h5 class="font-heading font-bold text-sm uppercase text-slate-200 tracking-wider">Hubungi Kami</h5>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li class="flex items-center gap-2">
+              <span>WA:</span>
+              <a href="https://wa.me/6281234567890" target="_blank"
+                class="hover:text-brand-redLight transition-colors">+62 812-3456-7890</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <span>Email:</span>
+              <a href="mailto:info@inspectpro.id"
+                class="hover:text-brand-redLight transition-colors">info@inspectpro.id</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <span>Instagram:</span>
+              <a href="https://instagram.com/" target="_blank"
+                class="hover:text-brand-redLight transition-colors">@inspectpro_id</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Legal Disclaimer & Copyright -->
+      <div
+        class="border-t border-slate-900/90 pt-8 text-center text-[10px] text-slate-500 leading-relaxed flex flex-col gap-3">
+        <p>
+          Disclaimer: InspectPro Indonesia bekerja sebagai pihak ketiga independen. Rekomendasi "Go/No-Go" yang kami
+          berikan didasarkan atas kondisi teknis kendaraan pada saat diinspeksi. Keputusan transaksi pembelian
+          sepenuhnya berada di tangan klien.
+        </p>
+        <p>
+          © 2026 InspectPro Auto Inspector. Hak Cipta Dilindungi Undang-Undang.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING STICKY WHATSAPP BUTTON (Pulsing Widget) -->
+  <div class="fixed bottom-6 right-6 z-50 md:bottom-8 md:right-8 flex flex-col items-end">
+    <!-- Interactive Notification bubble -->
+    <div id="wa-bubble"
+      class="mb-2 bg-slate-900 border border-slate-800 text-[10px] sm:text-xs text-white px-3.5 py-2.5 rounded-xl shadow-xl max-w-[220px] transition-all duration-500 scale-100 flex items-center gap-2.5">
+      <div class="relative flex h-2 w-2 shrink-0">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-redLight opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-red"></span>
+      </div>
+      <span>Tanya Admin / Konsultasi Gratis Sekarang!</span>
+      <button onclick="closeWaBubble()"
+        class="text-slate-500 hover:text-white font-extrabold focus:outline-none shrink-0 ml-1">✕</button>
+    </div>
+
+    <!-- Pulsing WA Badge Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20InspectPro%2C%20saya%20mau%20tanya-tanya%20dulu%20mengenai%20jasa%20inspeksi%20mobil%20bekas%20di%20area%20Bandung%20Raya."
+      target="_blank"
+      class="h-14 w-14 sm:h-16 sm:w-16 rounded-full bg-emerald-500 flex items-center justify-center text-white shadow-2xl hover:bg-emerald-600 transition-all duration-300 hover:scale-110 active:scale-95 pulse-effect cursor-pointer glow-red border border-emerald-400/30">
+      <!-- Big WA Logo -->
+      <svg class="h-7 w-7 sm:h-8 sm:w-8 fill-current" viewBox="0 0 24 24">
+        <path
+          d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.485.002 9.948-4.463 9.95-9.953.002-2.659-1.03-5.16-2.906-7.038A9.85 9.85 0 0 0 12.008 1.54c-5.485 0-9.95 4.464-9.952 9.955-.001 1.632.493 3.224 1.429 4.78l-.986 3.6 3.692-.969zm10.748-6.196c-.276-.139-1.637-.808-1.89-.9-.253-.093-.437-.139-.621.139-.184.277-.713.9-.874 1.085-.16.186-.322.208-.598.069-.276-.139-1.168-.431-2.225-1.374-.822-.733-1.377-1.639-1.538-1.916-.16-.277-.018-.427.12-.564.124-.123.276-.323.414-.485.137-.162.184-.277.276-.462.092-.185.046-.347-.023-.486-.069-.139-.621-1.498-.85-2.051-.223-.538-.448-.465-.621-.474-.16-.008-.344-.01-.529-.01-.184 0-.483.069-.736.347-.253.277-.966.944-.966 2.3 0 1.357.989 2.668 1.127 2.853.138.185 1.947 2.973 4.717 4.168.659.284 1.173.454 1.573.581.662.21 1.265.18 1.742.109.531-.079 1.637-.67 1.867-1.319.23-.648.23-1.204.161-1.319-.069-.115-.253-.185-.529-.324z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT SCRIPTS -->
+  <script>
+    // 1. Mobile Menu Toggler
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      }
+    });
+
+    // Close mobile menu on click link
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // 2. Interactive Decision Calculator Toggler (Skenario)
+    function toggleScenario(type) {
+      const btnA = document.getElementById('scenario-a-btn');
+      const btnB = document.getElementById('scenario-b-btn');
+      const contentA = document.getElementById('content-scenario-a');
+      const contentB = document.getElementById('content-scenario-b');
+
+      if (type === 'A') {
+        // Activate A
+        btnA.className = 'px-4 py-2 rounded-md text-xs md:text-sm font-semibold transition-all duration-300 bg-red-700 text-white glow-red';
+        btnB.className = 'px-4 py-2 rounded-md text-xs md:text-sm font-semibold transition-all duration-300 text-slate-400 hover:text-white';
+        contentA.classList.remove('hidden');
+        contentB.classList.add('hidden');
+      } else {
+        // Activate B
+        btnB.className = 'px-4 py-2 rounded-md text-xs md:text-sm font-semibold transition-all duration-300 bg-red-700 text-white glow-red';
+        btnA.className = 'px-4 py-2 rounded-md text-xs md:text-sm font-semibold transition-all duration-300 text-slate-400 hover:text-white';
+        contentB.classList.remove('hidden');
+        contentA.classList.add('hidden');
+      }
+    }
+
+    // 3. FAQ Accordion Click Handler
+    function toggleFaq(index) {
+      const answer = document.getElementById(`faq-answer-${index}`);
+      const icon = document.getElementById(`faq-icon-${index}`);
+
+      const isOpen = answer.classList.contains('open');
+
+      // Close all FAQs first
+      const allAnswers = document.querySelectorAll('.faq-answer');
+      const allIcons = document.querySelectorAll('.faq-answer + button span, button span[id^="faq-icon-"]');
+
+      allAnswers.forEach(ans => ans.classList.remove('open'));
+      allIcons.forEach(ico => ico.textContent = '+');
+
+      if (!isOpen) {
+        // Open the clicked one
+        answer.classList.add('open');
+        icon.textContent = '−';
+      }
+    }
+
+    // 4. Floating WhatsApp Close Notification Bubble
+    function closeWaBubble() {
+      const bubble = document.getElementById('wa-bubble');
+      bubble.style.opacity = '0';
+      setTimeout(() => {
+        bubble.style.display = 'none';
+      }, 500);
+    }
+
+    // Automatically fade out the WhatsApp notification bubble after 12 seconds
+    setTimeout(() => {
+      const bubble = document.getElementById('wa-bubble');
+      if (bubble) {
+        bubble.style.opacity = '0';
+        setTimeout(() => {
+          bubble.style.display = 'none';
+        }, 500);
+      }
+    }, 12000);
+  </script>
+</body>
+
+</html>
